@@ -85,7 +85,7 @@ Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computin
 ## 📊 GitHub at a Glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaziqEman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages used by HaziqEman" />
+  <img src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=HaziqEman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages used by HaziqEman" />
 </p>
 
 <p align="center">
