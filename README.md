@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-six-navy-txy0w3nycg.vercel.app">
+  <a href="https://haziqaiman.vercel.app">
     <img src="https://img.shields.io/badge/Live_Portfolio-2F5BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
   <a href="mailto:aziqa252@gmail.com">
@@ -26,7 +26,7 @@ Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computin
 
 > Curious by nature. Builder by practice. Always learning, one project at a time.
 
-🌐 **Portfolio:** [portfolio-six-navy-txy0w3nycg.vercel.app](https://portfolio-six-navy-txy0w3nycg.vercel.app)
+🌐 **Portfolio:** [haziqaiman.vercel.app](https://haziqaiman.vercel.app)
 
 ## 🧰 My Toolkit
 
