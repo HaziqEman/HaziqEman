@@ -9,6 +9,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&center=true&vCenter=true&width=560&lines=Ideas+into+useful+software;Web+%2B+Mobile+%2B+AI;Always+learning" alt="Ideas into useful software; Web + Mobile + AI; Always learning" />
 </p>
 
+<p align="center">
+  <a href="https://portfolio-six-navy-txy0w3nycg.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Portfolio-2F5BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="mailto:aziqa252@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 ---
 
 ## ✨ A Little About Me
@@ -16,6 +25,8 @@
 Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computing student at **UiTM**. I enjoy learning through hands-on projects, from building web and mobile apps to exploring AI-powered ideas.
 
 > Curious by nature. Builder by practice. Always learning, one project at a time.
+
+🌐 **Portfolio:** [portfolio-six-navy-txy0w3nycg.vercel.app](https://portfolio-six-navy-txy0w3nycg.vercel.app)
 
 ## 🧰 My Toolkit
 
@@ -46,13 +57,14 @@ Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computin
 
 - 🥉 Bronze Award (team)
 - 🚀 NASA Space Apps Challenge 2026
+- 🛡️ Certified Penetration Tester (CPT) — CyberSecurity Malaysia
 
 ## 🚀 Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 MindVault</h3>
+      <h3>🧠 <a href="https://github.com/HaziqEman/mindvault">MindVault</a></h3>
       <p>An AI-powered personal knowledge assistant for document search, Q&amp;A, and exploring connections through a knowledge graph.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
@@ -62,7 +74,10 @@ Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computin
     <td width="50%" valign="top">
       <h3>📓 <a href="https://github.com/HaziqEman/ElogBookSystem">E-Logbook</a></h3>
       <p><strong>Final Year Project</strong> — a mobile app for internship students, featuring AI-assisted writing and reminders.</p>
-      <p><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /></p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+      </p>
     </td>
   </tr>
   <tr>
