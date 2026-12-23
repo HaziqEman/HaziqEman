@@ -66,6 +66,7 @@ Hey, I'm **Ziqq** — a Bachelor of Computer Science (Hons.) Netcentric Computin
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/HaziqEman/mindvault">MindVault</a></h3>
       <p>An AI-powered personal knowledge assistant for document search, Q&amp;A, and exploring connections through a knowledge graph.</p>
+      <p><a href="https://mindvault-l6y2.onrender.com">Live Demo</a> · <a href="https://github.com/HaziqEman/mindvault">GitHub Repo</a></p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
         <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
